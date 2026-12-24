@@ -18,7 +18,7 @@
   :in-order-to ((test-op (test-op "score-parity/tests"))))
 
 (defsystem "score-parity/tests"
-  :depends-on ("score-parity" (:version "rove" "0.11.1")
+  :depends-on ("score-parity" (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2")
                (:version "score-backend-musicxml" "0.1.0") (:version "score-backend-midi" "0.1.0"))
   :pathname "tests"
   :serial t
